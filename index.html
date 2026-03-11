@@ -233,5 +233,21 @@ const reveals=document.querySelectorAll('.reveal');
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.08});
 reveals.forEach(r=>obs.observe(r));
 </script>
+  <a href="https://wa.me/2250778019011" target="_blank" class="whatsapp-btn">💬 Discuter sur WhatsApp</a>
+<style>
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+z-index:1000;
+}
+</style>
 </body>
   </html>
